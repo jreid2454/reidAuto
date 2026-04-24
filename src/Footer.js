@@ -10,7 +10,7 @@ export default class Footer extends React.Component{
                 <div style={styles.left}>
                     <p style={styles.p}>Reid's Auto Service</p>
                     <p style={styles.p}>Phone: <a style={styles.a} href='tel:2154796715'>(215) 479-6715</a></p>
-                    <p style={styles.p}>Email: <a style={styles.a} href='mailto:reidauto@gmail.com'>reidauto@gmail.com</a></p>
+                    <p style={styles.p}>Email: <a style={styles.a} href='mailto:reidautoservice@comcast.net'>reidautoservice@comcast.net</a></p>
                     <p style={styles.p}>1320 S 3rd St, Philladelphia, PA 19147</p>
                 </div>
                 <div id="footerR" style={styles.right}>

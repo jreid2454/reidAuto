@@ -16,7 +16,7 @@ export default class Intro extends React.Component{
                  <p style={styles.or}>OR</p>
                  <div style={styles.options}>
                      <p><a class='aTag' href='tel:2154796715'><i class="fas fa-phone fa-2x"></i></a></p>
-                     <p><a class='aTag' href='mailto:reidauto@gmail.com'><i class="fas fa-envelope fa-2x"></i></a></p>
+                     <p><a class='aTag' href='mailto:reidautoservice@comcast.net'><i class="fas fa-envelope fa-2x"></i></a></p>
                  </div>
                 </div>
             </div>

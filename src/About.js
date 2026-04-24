@@ -20,7 +20,7 @@ export default class About extends React.Component{
                     We here at Reid's Auto are happy to be able to give back to South Philly by offering affordable 
                     car maintenance and repair that you can count on. Many of our customers come to us after going to the 
                     dealership 4-6 times with no success, while we are able to have them back on the road after the first 
-                    vist! So skip the hassle and save your time and money, and visit Reid's Auto Service today!
+                    visit! So skip the hassle and save your time and money, and visit Reid's Auto Service today!
                     </p>
                 </div>
             </div>
@@ -29,7 +29,7 @@ export default class About extends React.Component{
 }
 
 const styles = {
-    wrapper: {width: '100%', height: '400px', backgroundColor: '#121212d9', paddingTop: '10px', borderTop: '1px groove rgb(56, 56, 255)'},
+    wrapper: {width: '100%', height: '400px', paddingTop: '10px', borderTop: '1px groove rgb(56, 56, 255)', marginBottom: "190px"},
     header: {fontSize: '4vh', color: 'yellow'},
     p: {fontSize: '3vh', color: 'white', padding: '10px 10vw 0 10vw'}
 }

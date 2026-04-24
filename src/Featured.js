@@ -20,7 +20,7 @@ export default class Featured extends React.Component{
 }
 
 const styles = {
-    wrapper: {marginTop: '495px', width: '100%', height: '400px', backgroundColor: '#121212d9', paddingTop: '20px'},
+    wrapper: {marginTop: '495px', width: '100%', height: '400px', paddingTop: '20px'},
     header: {color: 'white', fontSize: '4vh'},
     features: {display: 'flex'}
 }

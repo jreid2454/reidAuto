@@ -15,13 +15,13 @@ export default class Feature extends React.Component{
     check(){
         switch(this.props.type){
             case 'brakes':
-                this.setState({id: 'brakes', type: 'Brakes and Rotors', price: '$290 per axle'});
+                this.setState({id: 'brakes', type: 'Brakes and Rotors', price: '$380 - $399 per axle'});
                 break;
             case 'tires':
-                this.setState({id: 'tires', type: 'Tire Rotation', price: '$20'});
+                this.setState({id: 'tires', type: 'Tire Rotation', price: '$24.99 - $29.99'});
                 break;
             case 'oil':
-                this.setState({id: 'oil', type: 'Oil Change', price: '$36.95 (Synthetic $70)'});
+                this.setState({id: 'oil', type: 'Oil Change', price: '$57 (Synthetic $77)'});
                 break;
         }
     }

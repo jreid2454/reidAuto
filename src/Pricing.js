@@ -8,7 +8,28 @@ export default class Pricing extends React.Component{
         }
     }
 
-    full_list = ['Cabin Filter - $45', 'Throttle Body Service with Air Filters - $54.95', 'Coolant Service - $39.95', 'State Inspection - $85', 'Oil Change 5 Qrts - $36.95', 'Synthetic Oil Change 5 Qrts - $70', 'Brakes and Rotors - $290 per Axle', 'Tire Rotation (Car) - $20', 'Tire Rotation (Truck) - $25', 'Balance Tires (2) - $29.99', 'Turn Signal Bulb - $16', 'Headlight Bulb - $48.50', 'Electrical Diagnosis - $85', 'A/C Charge - $90'];
+    full_list = [
+     'Cabin Filter - $64.99',
+     'Air Filter - $39.99',
+     'Throttle Body Service - $54.95',
+     'Coolant Service - $39.95',
+     'State Inspection and Emissions (Pass or Fail) - $92',
+     'Regular Oil Change 5 Qrts - $57',
+     'Synthetic Oil Change 5 Qrts - $77',
+     'Brakes and Rotors (Average Car) - $380 per Axle',
+     'Brakes and Rotors (Small SUV) - $399 per Axle',
+     'Brakes and Rotors (Trucks) - Call For Pricing',
+     'Tire Rotation (Car) - $24.99',
+     'Tire Rotation (Truck) - $29.99',
+     'Balance Car Tires (2) - $59.99',
+     'Balance Truck Tires (2) - $69.99',
+     'Turn Signal Bulb - $25',
+     'Headlight Bulb - $70',
+     'Electrical Diagnosis - $85',
+     'A/C Charge (R134) - $249.99',
+     'A/C Charge (R1234YF Freon) - $399',
+     'A/C System Check - $49.99'
+    ];
     
     getList = (prices) =>{
         prices = prices.sort();
@@ -45,9 +66,9 @@ export default class Pricing extends React.Component{
 }
 
 const styles = {
-    wrapper: {width: '100%', height: '400px', backgroundColor: '#121212d9', paddingTop: '40px'},
+    wrapper: {width: '100%', height: '700px', paddingTop: '40px'},
     input: {left: '10vw', position: 'absolute', fontSize: '2vh', width: '250px', height: '30px', borderRadius: "25px", paddingLeft: '20px', outline: 'none'},
-    ul: {listStyleType: 'none', width: '70%', height: '350px', overflow: 'auto', margin: 'auto', color: 'white'},
+    ul: {listStyleType: 'none', width: '70%', height: '650px', overflow: 'auto', margin: 'auto', color: 'white'},
     li: {fontSize: '3vh', width: '100%', height: '90px', borderBottom: '1px groove black'},
     p: {marginTop: '50px'}
 }
