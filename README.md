@@ -1,3 +1,17 @@
+# Build commands
+
+`npm run build`
+    Builds the project and updates the 'build' directory
+
+`firebase deploy`
+    Deploys to firebae, updating it with the new build dir
+
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
