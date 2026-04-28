@@ -21,7 +21,7 @@ export default class Feature extends React.Component{
                 this.setState({id: 'tires', type: 'Tire Rotation', price: '$24.99 - $29.99'});
                 break;
             case 'oil':
-                this.setState({id: 'oil', type: 'Oil Change', price: '$57 (Synthetic $77)'});
+                this.setState({id: 'oil', type: 'Oil Change', price: '$70 (Synthetic $90)'});
                 break;
         }
     }
